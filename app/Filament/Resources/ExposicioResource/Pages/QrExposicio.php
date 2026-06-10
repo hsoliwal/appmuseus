@@ -37,19 +37,4 @@ class QrExposicio extends Page
     {
         return route('exposicio.show', ['idioma' => $idioma, 'slug' => $this->record->slug]);
     }
-
-    public function downloadPng(string $idioma = 'ca')
-    {
-        $url = route('exposicio.show', ['idioma' => $idioma, 'slug' => $this->record->slug]);
-        $png = QrCode::format('png')
-            ->size(500)
-            ->margin(2)
-            ->generate($url);
-
-        return response()->streamDownload(function () use ($png, $idioma) {
-            echo $png;
-        }, 'qr-' . $this->record->slug . '-' . $idioma . '.png', [
-            'Content-Type' => 'image/png',
-        ]);
-    }
 }
