@@ -1,0 +1,92 @@
+[
+  {
+    "id": "REQ-CAT-001",
+    "title": "Canonical place and venue identity",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-CAT-002",
+    "title": "Source provenance and rights",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-CAT-003",
+    "title": "Provider freshness and replaceable adapters",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-CAT-004",
+    "title": "Versioned public content hierarchy",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-CAT-005",
+    "title": "Localization and accessible variants",
+    "priority": "P1",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-QR-001",
+    "title": "Reuse one stable short-link and QR substrate",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-QR-002",
+    "title": "QR payload is a stable locator, not the menu database",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-QR-003",
+    "title": "Hierarchical branding with scannability guardrails",
+    "priority": "P1",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-QR-004",
+    "title": "Browser-first visitor path and accessible fallback",
+    "priority": "P1",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-AN-001",
+    "title": "Privacy-aware scan/open/visit analytics",
+    "priority": "P1",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-MENU-001",
+    "title": "Menu catalogue supports categories, item variations and modifiers",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-MENU-002",
+    "title": "Menu price and availability freshness",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-ORD-001",
+    "title": "Optional POS/order adapter boundary",
+    "priority": "P1",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-SEC-001",
+    "title": "Tenant isolation and redirect safety",
+    "priority": "P0",
+    "status": "proposed-not-implemented"
+  },
+  {
+    "id": "REQ-EVID-001",
+    "title": "M3 append-only evidence and artifact verification",
+    "priority": "P0",
+    "status": "evidence-process-implemented"
+  }
+]
