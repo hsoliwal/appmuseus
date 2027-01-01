@@ -1,0 +1,90 @@
+[
+  {
+    "id": "CLM-001",
+    "status": "supported-by-static-source-inspection",
+    "sourceIds": [
+      "SRC-VAL-002",
+      "SRC-VAL-003",
+      "SRC-VAL-004",
+      "SRC-VAL-006",
+      "SRC-VAL-007",
+      "SRC-VAL-008"
+    ]
+  },
+  {
+    "id": "CLM-002",
+    "status": "supported-by-static-source-inspection",
+    "sourceIds": [
+      "SRC-APP-002",
+      "SRC-APP-003",
+      "SRC-APP-004",
+      "SRC-APP-005",
+      "SRC-APP-007"
+    ]
+  },
+  {
+    "id": "CLM-003",
+    "status": "qualified-inference",
+    "sourceIds": [
+      "SRC-VAL-002",
+      "SRC-VAL-005",
+      "SRC-VAL-006",
+      "SRC-APP-002",
+      "SRC-APP-003",
+      "EXT-SQUARE-001",
+      "EXT-TOAST-001"
+    ]
+  },
+  {
+    "id": "CLM-004",
+    "status": "supported-by-official-api-documentation",
+    "sourceIds": [
+      "EXT-SQUARE-001",
+      "EXT-SQUARE-002"
+    ]
+  },
+  {
+    "id": "CLM-005",
+    "status": "supported-by-official-api-documentation",
+    "sourceIds": [
+      "EXT-TOAST-001",
+      "EXT-TOAST-002",
+      "EXT-TOAST-003"
+    ]
+  },
+  {
+    "id": "CLM-006",
+    "status": "supported-by-official-policy-documentation",
+    "sourceIds": [
+      "EXT-PLACES-001",
+      "EXT-PLACES-002",
+      "EXT-OSM-001"
+    ]
+  },
+  {
+    "id": "CLM-007",
+    "status": "supported-by-w3c-guidance",
+    "sourceIds": [
+      "EXT-W3C-001",
+      "EXT-W3C-002"
+    ]
+  },
+  {
+    "id": "CLM-008",
+    "status": "qualified-standards-observation",
+    "sourceIds": [
+      "EXT-GS1-001",
+      "SRC-VAL-002"
+    ]
+  },
+  {
+    "id": "CLM-009",
+    "status": "explicitly-not-substantiated",
+    "sourceIds": [
+      "SRC-VAL-002",
+      "SRC-APP-008",
+      "EXT-SQUARE-002",
+      "EXT-TOAST-002"
+    ]
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "SRC-VAL-001",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/README.md",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-002",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/packages/core/features/links/schema.ts",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-003",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/packages/core/features/links/qr/shared.ts",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-004",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/packages/core/features/links/qr/qr-branding.server.ts",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-005",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/packages/core/features/links/get-or-create-short-link.ts",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-006",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/apps/links/src/routes/s.$code.tsx",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-007",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/packages/core/features/links/get-short-link-analytics.server.ts",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-008",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/packages/core/features/qrcodes/README.md",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-009",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/.github/workflows/ci.yml",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-010",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/AGENTS.md",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-VAL-011",
+    "url": "https://github.com/hsoliwal/valguide/blob/main/LICENSE",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-001",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/README.md",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-002",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/routes/web.php",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-003",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/app/Http/Controllers/PecaController.php",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-004",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/app/Http/Controllers/ExposicioController.php",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-005",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/app/Models/Estadistica.php",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-006",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/app/Http/Middleware/HandleRedireccions.php",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-007",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/app/Filament/Resources/PecaResource/Pages/QrPeca.php",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-008",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/tests/Feature/ExampleTest.php",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-009",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/composer.json",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "SRC-APP-010",
+    "url": "https://github.com/hsoliwal/appmuseus/blob/main/LICENSE",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-PLACES-001",
+    "url": "https://developers.google.com/maps/documentation/places/web-service/place-details",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-PLACES-002",
+    "url": "https://developers.google.com/maps/documentation/places/web-service/policies",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-OSM-001",
+    "url": "https://operations.osmfoundation.org/policies/nominatim/",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-TOAST-001",
+    "url": "https://doc.toasttab.com/doc/devguide/apiGettingMenuInformationFromTheMenusAPI.html",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-TOAST-002",
+    "url": "https://doc.toasttab.com/openapi/orders/overview/",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-TOAST-003",
+    "url": "https://doc.toasttab.com/",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-SQUARE-001",
+    "url": "https://developer.squareup.com/reference/square/catalog-api",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-SQUARE-002",
+    "url": "https://developer.squareup.com/reference/square/orders-api/create-order",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-W3C-001",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-W3C-002",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+    "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "EXT-GS1-001",
+    "url": "https://www.gs1ie.org/standards/data-carriers/barcodes/qr-codes-powered-by-gs1/qr-code-with-gs1-digital-link-syntax/",
+    "checkedOn": "2026-12-23"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "manifestVersion": 1,
+  "packId": "M3-EVIDENCE-PLACE-QR-001",
+  "pass": "P01",
+  "generatedOn": "2026-12-23",
+  "algorithm": "SHA-256",
+  "localAppMuseusArchive": {
+    "name": "appmuseus-M3-evidence-p01.zip",
+    "sha256": "8a54be3a1f762e33846e9e73383e6efa3e5e57fc14eacce02651db0c77eb842b",
+    "bytes": 110954
+  },
+  "crossProjectArchive": {
+    "url": "https://github.com/hsoliwal/valguide/blob/docs/m3-place-qr-evidence-p01-20261223/docs/engineering/evidence/PlaceAtlas-M3-Evidence-P01.zip",
+    "sha256": "e05fcba70eaf345b442ce2615793c47de8974e4e1baa07d9eb9cb8f200089ef6",
+    "bytes": 219912
+  },
+  "counts": {
+    "sources": 32,
+    "requirements": 15,
+    "tests": 32,
+    "claims": 9,
+    "fullAppendOnlyEventsInArchive": 56,
+    "standaloneLogEvents": 7,
+    "standaloneSvgDiagrams": 3
+  },
+  "validation": {
+    "evidenceChecksPassed": 6,
+    "evidenceChecksFailed": 0,
+    "applicationScenariosNotRun": 26,
+    "applicationTestsExecuted": false,
+    "physicalQrScansExecuted": false,
+    "posSandboxTestsExecuted": false
+  }
+}
