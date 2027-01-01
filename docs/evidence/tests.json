@@ -1,0 +1,162 @@
+[
+  {
+    "id": "TST-EVID-001",
+    "kind": "evidence-pack-test",
+    "status": "passed-local"
+  },
+  {
+    "id": "TST-EVID-002",
+    "kind": "evidence-pack-test",
+    "status": "passed-local"
+  },
+  {
+    "id": "TST-EVID-003",
+    "kind": "evidence-pack-test",
+    "status": "passed-local"
+  },
+  {
+    "id": "TST-EVID-004",
+    "kind": "evidence-pack-test",
+    "status": "passed-local"
+  },
+  {
+    "id": "TST-EVID-005",
+    "kind": "evidence-pack-test",
+    "status": "passed-local"
+  },
+  {
+    "id": "TST-EVID-006",
+    "kind": "evidence-pack-test",
+    "status": "passed-local"
+  },
+  {
+    "id": "TST-CAT-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-CAT-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-CAT-003",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-CAT-004",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-CAT-005",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-PUB-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-I18N-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-QR-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-QR-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-QR-003",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-QR-004",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-LINK-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-LINK-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-LINK-003",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-AN-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-PRIV-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-PRIV-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-MENU-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-MENU-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-ADAPTER-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-ADAPTER-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-ORDER-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-ORDER-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-SEC-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-A11Y-001",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  },
+  {
+    "id": "TST-A11Y-002",
+    "kind": "application-manual-integration-test-plan",
+    "status": "not-run"
+  }
+]
