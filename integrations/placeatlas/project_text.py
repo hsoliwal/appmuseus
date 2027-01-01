@@ -1,6 +1,8 @@
 """AppMuseus text-only interchange extension, no application or database access."""
 import argparse
 import json
+import os
+import tempfile
 import re
 import sys
 from pathlib import Path
@@ -45,6 +47,24 @@ def project(raw, locale):
         raise ValueError("output boundary")
     return result
 
+def publish_new(output, payload):
+    """Publish a closed, complete file once in a trusted local output directory."""
+    stage = tempfile.TemporaryDirectory(dir=output.parent, prefix=".placeatlas-")
+    try:
+        pending = Path(stage.name) / "candidate"
+        with pending.open("xb") as stream:
+            if stream.write(payload) != len(payload):
+                raise OSError("incomplete write")
+        # A hard link creates the destination only if absent, including at a race.
+        os.link(pending, output)
+    finally:
+        # The link, once created, is the commit point. Never roll back a winner.
+        try:
+            stage.cleanup()
+        except OSError:
+            print("DONOR_EVT\tAPP-MUSEUS-TEXT\tPROJECT\tCLEANUP_REQUIRED", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("locale", choices=sorted(LANGUAGES))
@@ -54,8 +74,7 @@ def main():
     try:
         with a.input.open("rb") as f:
             result = project(f.read(MAX_BYTES + 1), a.locale)
-        with a.output.open("xb") as f:
-            f.write(result)
+        publish_new(a.output, result)
     except (ValueError, UnicodeError, OSError, RecursionError):
         print("DONOR_EVT\tAPP-MUSEUS-TEXT\tPROJECT\tREJECTED", file=sys.stderr)
         return 1
