@@ -6,7 +6,7 @@ AppMuseus is the second QR-to-content implementation reference: multilingual exh
 
 ## Evidence artifacts
 
-- [Complete cross-project evidence archive (includes this AppMuseus pack, full JSON registries, append-only log, verifier, Mermaid sources, SVG and PNG renders)](https://github.com/hsoliwal/valguide/blob/docs/m3-place-qr-evidence-p01-20261223/docs/engineering/evidence/PlaceAtlas-M3-Evidence-P01.zip)
+- The cross-project P01 archive is incomplete. Use the local files below. The [correction event](./evidence-log.jsonl) records the size and digest mismatch.
 - [Master evidence report](./overview.md)
 - [Source register](./sources.json)
 - [Requirement ledger](./requirements.json)
